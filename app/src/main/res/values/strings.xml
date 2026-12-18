@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Puregram</string>
+    <string name="tagline">Yengil, xavfsiz va erkin Telegram klienti</string>
+    <string name="cd_puregram_logo">Puregram logotipi</string>
+    <string name="cd_ghost_mode">Ghost Mode holati</string>
+    <string name="cd_hidden_vault">Yashirin chatlar</string>
+    <string name="cd_settings">Sozlamalar</string>
+    <string name="cd_back">Orqaga</string>
+    <string name="cd_send">Xabar yuborish</string>
+    <string name="cd_attach">Rasm yuborish</string>
+    <string name="cd_search">Qidirish</string>
+    <string name="cd_lock">Ilovani qulflash</string>
+    <string name="error_api_credentials_required">Iltimos, my.telegram.org dan olingan API ID va API Hash ni kiriting.</string>
+</resources>

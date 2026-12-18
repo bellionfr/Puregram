@@ -1,0 +1,6 @@
+{
+  "name": "Puregram",
+  "description": "Yengil, xavfsiz, maxfiylikka yo'naltirilgan va keng sozlanadigan Telegram Android klienti",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
